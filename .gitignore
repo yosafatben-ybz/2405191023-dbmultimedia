@@ -1,0 +1,13 @@
+# Python
+python-cbir/venv/
+__pycache__/
+*.pyc
+
+# Laravel
+laravel-cbir/vendor/
+laravel-cbir/node_modules/
+laravel-cbir/.env
+laravel-cbir/storage/logs/
+
+# Editor
+.vscode/
